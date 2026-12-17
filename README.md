@@ -1,10 +1,24 @@
 # Kinetic Shorts Studio
 
-**Turn a story and your media into an animated vertical explainer.**
+**Describe the Short you want. Give Claude Code a production kit to build it with.**
 
 Kinetic Shorts Studio is an open-source production kit for creators who make news recaps and explainers for YouTube Shorts, Reels, and TikTok. Start with your script, three visuals, and a voice track. The template brings them together in a 1080 × 1920 video with animated headlines, word-synced captions, stat callouts, and on-screen source credits.
 
 [See the workflow](docs/process.md) · [View the example script](examples/script-and-sources.example.md) · [Open the video template](template/index.html)
+
+## Why creators use it
+
+- **Start with a brief, not a blank timeline.** Give Claude Code the repo and explain your audience, pacing, and style in plain English. The template gives it a concrete starting point for editing scenes, headlines, captions, and callouts.
+- **Get more than a script or a caption file.** The kit brings voiceover, word-synced captions, visuals, motion graphics, stat callouts, and on-screen sources into one editable video project.
+- **Build a repeatable format for your channel.** Keep the composition and swap in a new story, voice track, and visuals for the next episode. The editable files stay yours; review the draft before you publish.
+
+## Try it with Claude Code
+
+Open this repo in a workspace Claude Code can read and edit. Paste the brief below, or just describe your idea in your own words. If you are using a chat that cannot edit local files or run commands, ask it for a script and shot list first. Rendering needs a workspace with the required tools.
+
+> Read the Kinetic Shorts Studio README and template. Help me make a 35-second vertical explainer for **[audience]** about **[topic]**. I want viewers to understand **[one takeaway]**. Use my script and media, or ask me for anything missing. Plan a clear hook, three visual beats, readable captions, and source credits. Show me the plan before editing files. Once I approve, customize the template and, if you can run the local tools, render a preview for me to review. Do not invent sources or publish anything.
+
+**You bring:** the idea, sources for factual claims, and media you can use. **The kit brings:** the editable composition and render workflow. A local setup is still required, but you can ask your coding assistant to guide you through it.
 
 ## Make your first Short
 
@@ -13,7 +27,7 @@ Kinetic Shorts Studio is an open-source production kit for creators who make new
 3. **Sync and style.** Generate word timestamps with Whisper, correct names and numbers, and update the captions, headlines, and stat callouts in the template.
 4. **Render and review.** Check readability, timing, audio, and source credits before publishing.
 
-The included **Warm Cream** preset uses an ivory background, black type, orange accents, and fast cuts. This is a local template and workflow, not a hosted editor or an automatic publishing tool. Sample media is not bundled.
+The included **Warm Cream** preset uses an ivory background, black type, orange accents, and fast cuts. This runs in a local workspace rather than a hosted editor, and it does not publish automatically. Sample media is not bundled.
 
 ## Local setup
 
