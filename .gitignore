@@ -1,0 +1,11 @@
+.env
+.env.*
+!.env.example
+.venv/
+node_modules/
+export/
+*.mp4
+*.mp3
+*.wav
+.DS_Store
+__pycache__/
